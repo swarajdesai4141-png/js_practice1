@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Guessing Game</title>
+</head>
+<body>
+
+    <h2>Guess the Number</h2>
+
+    <script>
+        let correctNumber = 7;
+        let guess = 0;
+
+        while (guess != correctNumber) {
+            guess = Number(prompt("Guess a number between 1 and 10:"));
+
+            if (guess == correctNumber) {
+                alert("Congratulations! You guessed it right.");
+            } else {
+                alert("Wrong guess! Try again.");
+            }
+        }
+    </script>
+
+</body>
+</html>

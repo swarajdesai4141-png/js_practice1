@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reverse Number</title>
+</head>
+<body>
+
+    <h2>Reverse a Number</h2>
+
+    <script>
+        let num = Number(prompt("Enter a number:"));
+        let reverse = 0;
+
+        while (num > 0) {
+            let digit = num % 10;
+            reverse = reverse * 10 + digit;
+            num = Math.floor(num / 10);
+        }
+
+        document.write("Reverse number = " + reverse);
+    </script>
+
+</body>
+</html>
